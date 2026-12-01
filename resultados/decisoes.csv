@@ -1,0 +1,8 @@
+﻿decisao,regra,alternativa,evidencia,efeito
+Nó,ID OpenAlex; não fundir nomes,Fusão por nome,160 nomes ambíguos,Fusão ingênua: 5922 → 5827 nós; não prova identidade
+Consórcios,Excluir n_autores > 50; peso inteiro por trabalho,Sem corte / fracionário,19 trabalhos; 53.9% dos pares,Todos: 75204 → 43941 arestas; interna: 6571 → 6549
+Tipos,"Excluir editorial, erratum e correction",Manter tudo,"{'editorial': 213, 'erratum': 3}",Final: 8691 trabalhos; 6518 arestas internas
+Duplicatas,Manter candidatos sem comprovação de versão,Remover título repetido,256 candidatos pela lista genérica declarada,0 remoções por título; CSV para revisão
+Afiliação,puc=1 por trabalho,PUC em qualquer ano para todos os trabalhos,2916 autorias sem instituição,Flags originais preservadas; não inferir docente
+Temas,"score >= 0,05; Jaccard na rede de temas",Só principal / todos,"{1: 0.8872, 2: 0.0579, 3: 0.0088}",15221 atribuições selecionadas de 25899
+Cobertura,Descrever produção indexada; não produtividade,Generalizar para universidade inteira,401 sem idioma e 105 sem área,Sem correção automática nem inferência sobre pessoas

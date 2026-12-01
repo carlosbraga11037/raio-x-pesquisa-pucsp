@@ -1,0 +1,27 @@
+﻿area,sum,count,mean
+Agricultural and Biological Sciences,10,41,0.24390243902439024
+Arts and Humanities,111,1617,0.0686456400742115
+"Biochemistry, Genetics and Molecular Biology",9,52,0.17307692307692307
+"Business, Management and Accounting",25,413,0.06053268765133172
+Chemistry,0,3,0.0
+Computer Science,31,182,0.17032967032967034
+Decision Sciences,7,58,0.1206896551724138
+Dentistry,1,7,0.14285714285714285
+Earth and Planetary Sciences,1,1,1.0
+"Economics, Econometrics and Finance",10,138,0.07246376811594203
+Energy,1,3,0.3333333333333333
+Engineering,19,99,0.1919191919191919
+Environmental Science,10,98,0.10204081632653061
+Health Professions,13,159,0.08176100628930817
+Immunology and Microbiology,0,13,0.0
+Materials Science,3,14,0.21428571428571427
+Mathematics,9,81,0.1111111111111111
+Medicine,154,856,0.17990654205607476
+Neuroscience,19,84,0.2261904761904762
+Nursing,2,10,0.2
+"Pharmacology, Toxicology and Pharmaceutics",0,9,0.0
+Physics and Astronomy,2,14,0.14285714285714285
+Psychology,80,715,0.11188811188811189
+Social Sciences,249,3965,0.06279949558638083
+Veterinary,0,1,0.0
+,5,58,0.08620689655172414

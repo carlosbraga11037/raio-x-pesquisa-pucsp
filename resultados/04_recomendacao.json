@@ -1,0 +1,55 @@
+{
+  "bipartido_autor_tema": {
+    "nos": 7606,
+    "arestas": 16652,
+    "densidade": 0.0005757591631092309,
+    "componentes": 61,
+    "isolados": 0,
+    "maior_componente": 7426,
+    "fracao_maior": 0.9763344727846437
+  },
+  "similaridade": {
+    "nos": 5888,
+    "arestas": 516545,
+    "densidade": 0.02980412118448165,
+    "componentes": 79,
+    "isolados": 63,
+    "maior_componente": 5780,
+    "fracao_maior": 0.9816576086956522
+  },
+  "pares_tematicos_sem_coautoria": 510029,
+  "sobreposicao_arestas": 6516,
+  "k": 100,
+  "acertos": 2,
+  "precisao_k": 0.02,
+  "aleatorio_media": 0.0003,
+  "aleatorio_dp": 0.001705872210923198,
+  "candidatos_dois_saltos": 11698,
+  "novas_arestas_futuras_elegiveis": 259,
+  "grafo_treino": {
+    "nos": 3962,
+    "arestas": 4134,
+    "densidade": 0.0005268429275287664,
+    "componentes": 2090,
+    "isolados": 1603,
+    "maior_componente": 444,
+    "fracao_maior": 0.11206461383139828
+  },
+  "grafo_futuro": {
+    "nos": 2855,
+    "arestas": 2688,
+    "densidade": 0.0006597800487716874,
+    "componentes": 1570,
+    "isolados": 1182,
+    "maior_componente": 67,
+    "fracao_maior": 0.023467600700525393
+  },
+  "pergunta_propria": {
+    "pergunta": "Saúde e Ciências Sociais compartilham temas sem transformá-los em coautorias internas?",
+    "pares_tematicos_cruzados": 12926,
+    "coautorias_cruzadas": 267,
+    "intersecao": 267,
+    "oportunidades": 12659,
+    "fracao_coautoria_entre_tematicos": 0.020656042085718706
+  }
+}

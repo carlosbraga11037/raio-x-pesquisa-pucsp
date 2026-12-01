@@ -1,0 +1,1 @@
+Copie aqui trabalhos.csv, autorias.csv e temas.csv do kit (kit/dados/). Os CSVs não vão no zip, conforme o enunciado.

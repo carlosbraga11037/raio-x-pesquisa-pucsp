@@ -1,0 +1,169 @@
+﻿condicao,semente,modelo,classe,recall
+sem_separacao_temporal_rotulo,7,maioria,Arts and Humanities,0.0
+sem_separacao_temporal_rotulo,7,maioria,"Business, Management and Accounting",0.0
+sem_separacao_temporal_rotulo,7,maioria,Health Professions,0.0
+sem_separacao_temporal_rotulo,7,maioria,Medicine,0.0
+sem_separacao_temporal_rotulo,7,maioria,Outras,0.0
+sem_separacao_temporal_rotulo,7,maioria,Psychology,0.0
+sem_separacao_temporal_rotulo,7,maioria,Social Sciences,1.0
+sem_separacao_temporal_rotulo,7,maioria_vizinhos_treino,Arts and Humanities,0.45
+sem_separacao_temporal_rotulo,7,maioria_vizinhos_treino,"Business, Management and Accounting",0.5
+sem_separacao_temporal_rotulo,7,maioria_vizinhos_treino,Health Professions,1.0
+sem_separacao_temporal_rotulo,7,maioria_vizinhos_treino,Medicine,0.7
+sem_separacao_temporal_rotulo,7,maioria_vizinhos_treino,Outras,0.6923076923076923
+sem_separacao_temporal_rotulo,7,maioria_vizinhos_treino,Psychology,0.3333333333333333
+sem_separacao_temporal_rotulo,7,maioria_vizinhos_treino,Social Sciences,0.8627450980392157
+sem_separacao_temporal_rotulo,7,logistica,Arts and Humanities,0.55
+sem_separacao_temporal_rotulo,7,logistica,"Business, Management and Accounting",0.0
+sem_separacao_temporal_rotulo,7,logistica,Health Professions,1.0
+sem_separacao_temporal_rotulo,7,logistica,Medicine,0.25
+sem_separacao_temporal_rotulo,7,logistica,Outras,0.0
+sem_separacao_temporal_rotulo,7,logistica,Psychology,0.0
+sem_separacao_temporal_rotulo,7,logistica,Social Sciences,0.13725490196078433
+sem_separacao_temporal_rotulo,7,GCN,Arts and Humanities,0.25
+sem_separacao_temporal_rotulo,7,GCN,"Business, Management and Accounting",0.5
+sem_separacao_temporal_rotulo,7,GCN,Health Professions,0.0
+sem_separacao_temporal_rotulo,7,GCN,Medicine,0.45
+sem_separacao_temporal_rotulo,7,GCN,Outras,0.07692307692307693
+sem_separacao_temporal_rotulo,7,GCN,Psychology,0.16666666666666666
+sem_separacao_temporal_rotulo,7,GCN,Social Sciences,0.37254901960784315
+com_separacao_temporal_rotulo,7,maioria,Arts and Humanities,0.0
+com_separacao_temporal_rotulo,7,maioria,"Business, Management and Accounting",0.0
+com_separacao_temporal_rotulo,7,maioria,Health Professions,0.0
+com_separacao_temporal_rotulo,7,maioria,Medicine,0.0
+com_separacao_temporal_rotulo,7,maioria,Outras,0.0
+com_separacao_temporal_rotulo,7,maioria,Psychology,0.0
+com_separacao_temporal_rotulo,7,maioria,Social Sciences,1.0
+com_separacao_temporal_rotulo,7,maioria_vizinhos_treino,Arts and Humanities,0.42105263157894735
+com_separacao_temporal_rotulo,7,maioria_vizinhos_treino,"Business, Management and Accounting",0.3333333333333333
+com_separacao_temporal_rotulo,7,maioria_vizinhos_treino,Health Professions,0.75
+com_separacao_temporal_rotulo,7,maioria_vizinhos_treino,Medicine,0.6666666666666666
+com_separacao_temporal_rotulo,7,maioria_vizinhos_treino,Outras,0.35714285714285715
+com_separacao_temporal_rotulo,7,maioria_vizinhos_treino,Psychology,0.2
+com_separacao_temporal_rotulo,7,maioria_vizinhos_treino,Social Sciences,0.8367346938775511
+com_separacao_temporal_rotulo,7,logistica,Arts and Humanities,0.21052631578947367
+com_separacao_temporal_rotulo,7,logistica,"Business, Management and Accounting",0.2222222222222222
+com_separacao_temporal_rotulo,7,logistica,Health Professions,0.5
+com_separacao_temporal_rotulo,7,logistica,Medicine,0.3333333333333333
+com_separacao_temporal_rotulo,7,logistica,Outras,0.14285714285714285
+com_separacao_temporal_rotulo,7,logistica,Psychology,0.0
+com_separacao_temporal_rotulo,7,logistica,Social Sciences,0.3673469387755102
+com_separacao_temporal_rotulo,7,GCN,Arts and Humanities,0.42105263157894735
+com_separacao_temporal_rotulo,7,GCN,"Business, Management and Accounting",0.1111111111111111
+com_separacao_temporal_rotulo,7,GCN,Health Professions,0.0
+com_separacao_temporal_rotulo,7,GCN,Medicine,0.47619047619047616
+com_separacao_temporal_rotulo,7,GCN,Outras,0.14285714285714285
+com_separacao_temporal_rotulo,7,GCN,Psychology,0.1
+com_separacao_temporal_rotulo,7,GCN,Social Sciences,0.10204081632653061
+sem_separacao_temporal_rotulo,42,maioria,Arts and Humanities,0.0
+sem_separacao_temporal_rotulo,42,maioria,"Business, Management and Accounting",0.0
+sem_separacao_temporal_rotulo,42,maioria,Health Professions,0.0
+sem_separacao_temporal_rotulo,42,maioria,Medicine,0.0
+sem_separacao_temporal_rotulo,42,maioria,Outras,0.0
+sem_separacao_temporal_rotulo,42,maioria,Psychology,0.0
+sem_separacao_temporal_rotulo,42,maioria,Social Sciences,1.0
+sem_separacao_temporal_rotulo,42,maioria_vizinhos_treino,Arts and Humanities,0.36363636363636365
+sem_separacao_temporal_rotulo,42,maioria_vizinhos_treino,"Business, Management and Accounting",0.5555555555555556
+sem_separacao_temporal_rotulo,42,maioria_vizinhos_treino,Health Professions,0.3333333333333333
+sem_separacao_temporal_rotulo,42,maioria_vizinhos_treino,Medicine,0.65
+sem_separacao_temporal_rotulo,42,maioria_vizinhos_treino,Outras,0.46153846153846156
+sem_separacao_temporal_rotulo,42,maioria_vizinhos_treino,Psychology,0.23076923076923078
+sem_separacao_temporal_rotulo,42,maioria_vizinhos_treino,Social Sciences,0.9782608695652174
+sem_separacao_temporal_rotulo,42,logistica,Arts and Humanities,0.5
+sem_separacao_temporal_rotulo,42,logistica,"Business, Management and Accounting",0.0
+sem_separacao_temporal_rotulo,42,logistica,Health Professions,1.0
+sem_separacao_temporal_rotulo,42,logistica,Medicine,0.45
+sem_separacao_temporal_rotulo,42,logistica,Outras,0.0
+sem_separacao_temporal_rotulo,42,logistica,Psychology,0.07692307692307693
+sem_separacao_temporal_rotulo,42,logistica,Social Sciences,0.08695652173913043
+sem_separacao_temporal_rotulo,42,GCN,Arts and Humanities,0.5909090909090909
+sem_separacao_temporal_rotulo,42,GCN,"Business, Management and Accounting",0.3333333333333333
+sem_separacao_temporal_rotulo,42,GCN,Health Professions,0.3333333333333333
+sem_separacao_temporal_rotulo,42,GCN,Medicine,0.3
+sem_separacao_temporal_rotulo,42,GCN,Outras,0.23076923076923078
+sem_separacao_temporal_rotulo,42,GCN,Psychology,0.0
+sem_separacao_temporal_rotulo,42,GCN,Social Sciences,0.10869565217391304
+com_separacao_temporal_rotulo,42,maioria,Arts and Humanities,0.0
+com_separacao_temporal_rotulo,42,maioria,"Business, Management and Accounting",0.0
+com_separacao_temporal_rotulo,42,maioria,Health Professions,0.0
+com_separacao_temporal_rotulo,42,maioria,Medicine,0.0
+com_separacao_temporal_rotulo,42,maioria,Outras,0.0
+com_separacao_temporal_rotulo,42,maioria,Psychology,0.0
+com_separacao_temporal_rotulo,42,maioria,Social Sciences,1.0
+com_separacao_temporal_rotulo,42,maioria_vizinhos_treino,Arts and Humanities,0.3684210526315789
+com_separacao_temporal_rotulo,42,maioria_vizinhos_treino,"Business, Management and Accounting",0.5555555555555556
+com_separacao_temporal_rotulo,42,maioria_vizinhos_treino,Health Professions,0.25
+com_separacao_temporal_rotulo,42,maioria_vizinhos_treino,Medicine,0.6666666666666666
+com_separacao_temporal_rotulo,42,maioria_vizinhos_treino,Outras,0.2857142857142857
+com_separacao_temporal_rotulo,42,maioria_vizinhos_treino,Psychology,0.18181818181818182
+com_separacao_temporal_rotulo,42,maioria_vizinhos_treino,Social Sciences,0.9166666666666666
+com_separacao_temporal_rotulo,42,logistica,Arts and Humanities,0.631578947368421
+com_separacao_temporal_rotulo,42,logistica,"Business, Management and Accounting",0.0
+com_separacao_temporal_rotulo,42,logistica,Health Professions,0.0
+com_separacao_temporal_rotulo,42,logistica,Medicine,0.42857142857142855
+com_separacao_temporal_rotulo,42,logistica,Outras,0.2857142857142857
+com_separacao_temporal_rotulo,42,logistica,Psychology,0.0
+com_separacao_temporal_rotulo,42,logistica,Social Sciences,0.041666666666666664
+com_separacao_temporal_rotulo,42,GCN,Arts and Humanities,0.5789473684210527
+com_separacao_temporal_rotulo,42,GCN,"Business, Management and Accounting",0.1111111111111111
+com_separacao_temporal_rotulo,42,GCN,Health Professions,0.5
+com_separacao_temporal_rotulo,42,GCN,Medicine,0.42857142857142855
+com_separacao_temporal_rotulo,42,GCN,Outras,0.35714285714285715
+com_separacao_temporal_rotulo,42,GCN,Psychology,0.09090909090909091
+com_separacao_temporal_rotulo,42,GCN,Social Sciences,0.125
+sem_separacao_temporal_rotulo,2026,maioria,Arts and Humanities,0.0
+sem_separacao_temporal_rotulo,2026,maioria,"Business, Management and Accounting",0.0
+sem_separacao_temporal_rotulo,2026,maioria,Health Professions,0.0
+sem_separacao_temporal_rotulo,2026,maioria,Medicine,0.0
+sem_separacao_temporal_rotulo,2026,maioria,Outras,0.0
+sem_separacao_temporal_rotulo,2026,maioria,Psychology,0.0
+sem_separacao_temporal_rotulo,2026,maioria,Social Sciences,1.0
+sem_separacao_temporal_rotulo,2026,maioria_vizinhos_treino,Arts and Humanities,0.5
+sem_separacao_temporal_rotulo,2026,maioria_vizinhos_treino,"Business, Management and Accounting",0.14285714285714285
+sem_separacao_temporal_rotulo,2026,maioria_vizinhos_treino,Health Professions,0.25
+sem_separacao_temporal_rotulo,2026,maioria_vizinhos_treino,Medicine,0.7391304347826086
+sem_separacao_temporal_rotulo,2026,maioria_vizinhos_treino,Outras,0.35714285714285715
+sem_separacao_temporal_rotulo,2026,maioria_vizinhos_treino,Psychology,0.5454545454545454
+sem_separacao_temporal_rotulo,2026,maioria_vizinhos_treino,Social Sciences,0.8666666666666667
+sem_separacao_temporal_rotulo,2026,logistica,Arts and Humanities,0.5909090909090909
+sem_separacao_temporal_rotulo,2026,logistica,"Business, Management and Accounting",0.0
+sem_separacao_temporal_rotulo,2026,logistica,Health Professions,0.25
+sem_separacao_temporal_rotulo,2026,logistica,Medicine,0.6086956521739131
+sem_separacao_temporal_rotulo,2026,logistica,Outras,0.0
+sem_separacao_temporal_rotulo,2026,logistica,Psychology,0.0
+sem_separacao_temporal_rotulo,2026,logistica,Social Sciences,0.13333333333333333
+sem_separacao_temporal_rotulo,2026,GCN,Arts and Humanities,0.3181818181818182
+sem_separacao_temporal_rotulo,2026,GCN,"Business, Management and Accounting",0.14285714285714285
+sem_separacao_temporal_rotulo,2026,GCN,Health Professions,0.75
+sem_separacao_temporal_rotulo,2026,GCN,Medicine,0.391304347826087
+sem_separacao_temporal_rotulo,2026,GCN,Outras,0.2857142857142857
+sem_separacao_temporal_rotulo,2026,GCN,Psychology,0.45454545454545453
+sem_separacao_temporal_rotulo,2026,GCN,Social Sciences,0.4222222222222222
+com_separacao_temporal_rotulo,2026,maioria,Arts and Humanities,0.0
+com_separacao_temporal_rotulo,2026,maioria,"Business, Management and Accounting",0.0
+com_separacao_temporal_rotulo,2026,maioria,Health Professions,0.0
+com_separacao_temporal_rotulo,2026,maioria,Medicine,0.0
+com_separacao_temporal_rotulo,2026,maioria,Outras,0.0
+com_separacao_temporal_rotulo,2026,maioria,Psychology,0.0
+com_separacao_temporal_rotulo,2026,maioria,Social Sciences,1.0
+com_separacao_temporal_rotulo,2026,maioria_vizinhos_treino,Arts and Humanities,0.3888888888888889
+com_separacao_temporal_rotulo,2026,maioria_vizinhos_treino,"Business, Management and Accounting",0.1111111111111111
+com_separacao_temporal_rotulo,2026,maioria_vizinhos_treino,Health Professions,0.75
+com_separacao_temporal_rotulo,2026,maioria_vizinhos_treino,Medicine,0.7272727272727273
+com_separacao_temporal_rotulo,2026,maioria_vizinhos_treino,Outras,0.2857142857142857
+com_separacao_temporal_rotulo,2026,maioria_vizinhos_treino,Psychology,0.36363636363636365
+com_separacao_temporal_rotulo,2026,maioria_vizinhos_treino,Social Sciences,0.8125
+com_separacao_temporal_rotulo,2026,logistica,Arts and Humanities,0.5555555555555556
+com_separacao_temporal_rotulo,2026,logistica,"Business, Management and Accounting",0.1111111111111111
+com_separacao_temporal_rotulo,2026,logistica,Health Professions,0.0
+com_separacao_temporal_rotulo,2026,logistica,Medicine,0.6363636363636364
+com_separacao_temporal_rotulo,2026,logistica,Outras,0.0
+com_separacao_temporal_rotulo,2026,logistica,Psychology,0.09090909090909091
+com_separacao_temporal_rotulo,2026,logistica,Social Sciences,0.125
+com_separacao_temporal_rotulo,2026,GCN,Arts and Humanities,0.6666666666666666
+com_separacao_temporal_rotulo,2026,GCN,"Business, Management and Accounting",0.4444444444444444
+com_separacao_temporal_rotulo,2026,GCN,Health Professions,0.5
+com_separacao_temporal_rotulo,2026,GCN,Medicine,0.6363636363636364
+com_separacao_temporal_rotulo,2026,GCN,Outras,0.0
+com_separacao_temporal_rotulo,2026,GCN,Psychology,0.09090909090909091
+com_separacao_temporal_rotulo,2026,GCN,Social Sciences,0.14583333333333334

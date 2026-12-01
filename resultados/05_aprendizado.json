@@ -1,0 +1,66 @@
+{
+  "embedding": "16 autovetores não triviais do laplaciano normalizado; sem passeios/Word2Vec",
+  "embedding_nos": 846,
+  "embedding_comunidades": 21,
+  "embedding_comparacao": [
+    {
+      "k": 10,
+      "nmi": 0.519806743245683,
+      "ari": 0.10103702304622222,
+      "silhueta": 0.22468974947189946
+    },
+    {
+      "k": 21,
+      "nmi": 0.7694133175858404,
+      "ari": 0.47815836438869924,
+      "silhueta": 0.45515569635838216
+    }
+  ],
+  "gcn_nos_elegiveis": 628,
+  "gcn_nos_grafo": 3962,
+  "rotulos_futuros_areas": {
+    "Social Sciences": 241,
+    "Decision Sciences": 7,
+    "Arts and Humanities": 92,
+    "Health Professions": 21,
+    "Psychology": 52,
+    "Medicine": 108,
+    "Business, Management and Accounting": 44,
+    "Neuroscience": 16,
+    "Computer Science": 15,
+    "Biochemistry, Genetics and Molecular Biology": 6,
+    "Agricultural and Biological Sciences": 5,
+    "Environmental Science": 3,
+    "Economics, Econometrics and Finance": 8,
+    "Materials Science": 6,
+    "Chemistry": 1,
+    "Mathematics": 1,
+    "Engineering": 1,
+    "Immunology and Microbiology": 1
+  },
+  "classes": [
+    "Arts and Humanities",
+    "Business, Management and Accounting",
+    "Health Professions",
+    "Medicine",
+    "Outras",
+    "Psychology",
+    "Social Sciences"
+  ],
+  "classes_raras_regra": "áreas com menos de 20 autores elegíveis no rótulo futuro → Outras",
+  "empates_futuro_total": 171,
+  "features": [
+    "log1p grau",
+    "log1p força",
+    "clustering",
+    "grau médio dos vizinhos"
+  ],
+  "sementes": [
+    7,
+    42,
+    2026
+  ],
+  "treino": "grafo 2021–2023 em ambas as condições; splits idênticos estratificados por rótulo futuro",
+  "teste": "rótulo futuro 2024–2025 vs rótulo 2021–2025; teste somente após early stopping por validação",
+  "limite": "Transdutivo; arestas e features de todos os nós do passado visíveis, rótulos de teste não. Universo exige atividade futura: viés de sobrevivência. Não equivale a previsão prospectiva de afiliação ou mérito."
+}

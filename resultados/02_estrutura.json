@@ -1,0 +1,43 @@
+{
+  "nos": 5888,
+  "arestas": 6518,
+  "densidade": 0.0003760819713296061,
+  "componentes": 2983,
+  "isolados": 2342,
+  "maior_componente": 846,
+  "fracao_maior": 0.1436820652173913,
+  "maior_distancia_media": 7.5121854323163655,
+  "maior_diametro": 19,
+  "maior_agrupamento": 0.6390134128626656,
+  "aleatorio": {
+    "nos": 846,
+    "arestas": 2165,
+    "distancia_media": 3.976272609005833,
+    "diametro": 9,
+    "agrupamento": 0.011355037518201782,
+    "graus_alterados": 758
+  },
+  "comunidades": 2999,
+  "modularidade": 0.9218078679989988,
+  "nmi_areas": 0.3520190044521613,
+  "rotulos_empate": 394,
+  "comunidades_temas": 282,
+  "temas": {
+    "nos": 1759,
+    "arestas": 4860,
+    "densidade": 0.0031432690386059407,
+    "componentes": 245,
+    "isolados": 189,
+    "maior_componente": 1429,
+    "fracao_maior": 0.8123934053439454
+  },
+  "nmi_temas_areas": 0.3627326141223357,
+  "nmi_temas_subareas": 0.514256535133208,
+  "temas_comunidades_nao_nomeadas": 276,
+  "arestas_entre_comunidades": 128,
+  "resiliencia_10_pontes": 431,
+  "resiliencia_10_aleatorios_media": 826.52,
+  "resiliencia_10_aleatorios_dp": 15.142311580468814,
+  "html_nos": 700,
+  "html_arestas": 1211
+}

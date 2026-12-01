@@ -1,0 +1,191 @@
+{
+  "trabalhos": 8924,
+  "autorias": 25093,
+  "temas_atribuicoes": 26457,
+  "autores": 13622,
+  "autores_puc": 5922,
+  "anos": {
+    "2021": 1940,
+    "2022": 1539,
+    "2023": 1872,
+    "2024": 1838,
+    "2025": 1735
+  },
+  "tipos": {
+    "article": 7945,
+    "book-chapter": 247,
+    "editorial": 213,
+    "conference-paper": 200,
+    "preprint": 76,
+    "review": 53,
+    "reference-entry": 43,
+    "dissertation": 36,
+    "book": 25,
+    "conference-abstract": 15,
+    "book-review": 15,
+    "paratext": 13,
+    "dataset": 11,
+    "other": 11,
+    "peer-review": 8,
+    "software": 8,
+    "erratum": 3,
+    "report": 1,
+    "standard": 1
+  },
+  "idiomas": {
+    "pt": 6476,
+    "en": 1755,
+    "ausente": 401,
+    "es": 226,
+    "fr": 35,
+    "de": 10,
+    "it": 7,
+    "ca": 4,
+    "gl": 3,
+    "hu": 2,
+    "cs": 2,
+    "ru": 2,
+    "id": 1
+  },
+  "dominios": {
+    "Social Sciences": 7076,
+    "Health Sciences": 1042,
+    "Physical Sciences": 499,
+    "Life Sciences": 202,
+    "ausente": 105
+  },
+  "areas": {
+    "Social Sciences": 4073,
+    "Arts and Humanities": 1653,
+    "Medicine": 864,
+    "Psychology": 729,
+    "Business, Management and Accounting": 422,
+    "Computer Science": 183,
+    "Health Professions": 160,
+    "Economics, Econometrics and Finance": 140,
+    "ausente": 105,
+    "Engineering": 99,
+    "Environmental Science": 99,
+    "Neuroscience": 87,
+    "Mathematics": 83,
+    "Decision Sciences": 59,
+    "Biochemistry, Genetics and Molecular Biology": 52,
+    "Agricultural and Biological Sciences": 41,
+    "Materials Science": 14,
+    "Physics and Astronomy": 14,
+    "Immunology and Microbiology": 13,
+    "Nursing": 10,
+    "Pharmacology, Toxicology and Pharmaceutics": 9,
+    "Dentistry": 7,
+    "Chemistry": 3,
+    "Energy": 3,
+    "Earth and Planetary Sciences": 1,
+    "Veterinary": 1
+  },
+  "sem_id_autor_trabalhos": 195,
+  "sem_area": 105,
+  "sem_idioma": 401,
+  "mediana_autores": 2.0,
+  "autoria_unica": 2915,
+  "mais_50": 19,
+  "com_100": 7,
+  "pares_total": 118112,
+  "pares_consorcios": 63689,
+  "pares_pelo_metadado_n_autores": 130016,
+  "autorias_sem_instituicao": 2916,
+  "nomes_multiplos_ids": 160,
+  "ids_envolvidos": 331,
+  "nomes_puc_multiplos_ids": 88,
+  "ids_multiplas_grafias_normalizadas": 0,
+  "titulos_repetidos_trabalhos": 386,
+  "candidatos_por_regra_explicitada": 256,
+  "titulos_candidatos": 118,
+  "temas_distintos": 2259,
+  "subareas": 212,
+  "areas_temas": 26,
+  "mediana_score": {
+    "1": 0.8872,
+    "2": 0.0579,
+    "3": 0.0088
+  },
+  "puc_um_trabalho": 3656,
+  "redes_brutas": {
+    "interna": {
+      "nos": 5922,
+      "arestas": 6571,
+      "densidade": 0.00037479863343090877,
+      "componentes": 2990,
+      "isolados": 2351,
+      "maior_componente": 846,
+      "fracao_maior": 0.14285714285714285
+    },
+    "todos": {
+      "nos": 13622,
+      "arestas": 75204,
+      "densidade": 0.0008106270048544813,
+      "componentes": 2572,
+      "isolados": 1135,
+      "maior_componente": 5431,
+      "fracao_maior": 0.39869329026574657
+    }
+  },
+  "redes_corte50": {
+    "interna": {
+      "nos": 5914,
+      "arestas": 6549,
+      "densidade": 0.00037455516212679386,
+      "componentes": 2989,
+      "isolados": 2350,
+      "maior_componente": 846,
+      "fracao_maior": 0.1430503889076767
+    },
+    "todos": {
+      "nos": 13085,
+      "arestas": 43941,
+      "densidade": 0.0005133170260952801,
+      "componentes": 2575,
+      "isolados": 1136,
+      "maior_componente": 4395,
+      "fracao_maior": 0.3358807795185327
+    }
+  },
+  "rede_final": {
+    "nos": 5888,
+    "arestas": 6518,
+    "densidade": 0.0003760819713296061,
+    "componentes": 2983,
+    "isolados": 2342,
+    "maior_componente": 846,
+    "fracao_maior": 0.1436820652173913
+  },
+  "trabalhos_final": 8691,
+  "hashes_csv": {
+    "autorias.csv": "00dc68213d6200670ab45a98e63cb762c904ef42d0fd015f8087f7be652d2c5a",
+    "temas.csv": "778db5c8d21bbf13a111ce7623f6c63477da9afd3d035bfe4ca3530155e1b9c2",
+    "trabalhos.csv": "ad27cba2eb38f5d457ca34db3388dc5ce9775c2c4ce04f82c9734adec507792f"
+  },
+  "excluidos_tipo": {
+    "editorial": 213,
+    "erratum": 3
+  },
+  "fusao_ingenua_sensibilidade": {
+    "nos": 5827,
+    "arestas": 6560,
+    "densidade": 0.0003864722687589427,
+    "componentes": 2910,
+    "isolados": 2278,
+    "maior_componente": 842,
+    "fracao_maior": 0.14449974257765574
+  },
+  "amostra_idioma": {
+    "n": 44,
+    "indeterminados": 5,
+    "divergencias_titulo": 12,
+    "metodo": "Leitura linguística dos títulos da amostra estratificada, até 5 por idioma, seed 42. Não confirma idioma do texto integral; tradução de título pode divergir legitimamente."
+  },
+  "bipartido_trabalho_autor_interno": {
+    "nos": 14278,
+    "arestas": 12700
+  },
+  "teste_projecao_bipartida_ok": true
+}

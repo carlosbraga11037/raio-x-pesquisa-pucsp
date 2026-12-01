@@ -1,0 +1,57 @@
+{
+  "instituicoes_parceiras": 1483,
+  "paises_parceiros": 84,
+  "bipartido_instituicoes": {
+    "nos": 9983,
+    "arestas": 16676,
+    "densidade": 0.0003346903922201704,
+    "componentes": 35,
+    "isolados": 30,
+    "maior_componente": 9942,
+    "fracao_maior": 0.9958930181308224
+  },
+  "bipartido_paises": {
+    "nos": 8551,
+    "arestas": 9646,
+    "densidade": 0.00026387256098770297,
+    "componentes": 1,
+    "isolados": 0,
+    "maior_componente": 8551,
+    "fracao_maior": 1.0
+  },
+  "rede_instituicoes": {
+    "nos": 1483,
+    "arestas": 15377,
+    "densidade": 0.01399304579203078,
+    "componentes": 4,
+    "isolados": 0,
+    "maior_componente": 1477,
+    "fracao_maior": 0.9959541469993257
+  },
+  "rede_paises": {
+    "nos": 85,
+    "arestas": 853,
+    "densidade": 0.2389355742296919,
+    "componentes": 1,
+    "isolados": 0,
+    "maior_componente": 85,
+    "fracao_maior": 1.0
+  },
+  "comunidades_instituicoes": 36,
+  "denominador": 8499,
+  "externos": 3914,
+  "internacionais": 771,
+  "fracao_externa": 0.46052476761971994,
+  "fracao_internacional": 0.09071655488881045,
+  "bruto": {
+    "instituicoes": 1647,
+    "paises": 86,
+    "denominador": 8729,
+    "externos": 4031,
+    "internacionais": 821,
+    "fracao_externa": 0.46179401993355484,
+    "fracao_internacional": 0.0940543017527781
+  },
+  "sem_instituicao_final": 2720,
+  "nota_paises": "Se autoria possui múltiplas instituições e países, o CSV não alinha instituição a país; classificação pode ser ambígua."
+}
