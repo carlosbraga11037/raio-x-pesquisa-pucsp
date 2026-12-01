@@ -3,6 +3,18 @@
 > **Trabalho em grupo**, publicado no meu portfólio com crédito a toda a equipe. Análise de redes de 8.924 trabalhos da PUC-SP indexados no OpenAlex (2021–2025): coautoria, comunidades de temas, pontes entre áreas, parcerias internacionais, predição de links e aprendizado em grafos (embedding espectral e GCN comparada a baselines). O relatório completo não está aqui porque traz dados pessoais da equipe.
 
 
+## Principais achados
+
+| Achado | Número |
+|---|---|
+| A rede interna é um arquipélago | só 846 dos 5.888 IDs de autores PUC (14,4%) estão no maior grupo conectado |
+| Poucas pontes seguram a rede | retirar 10 pontes reduz o maior grupo de 846 para 431 nós, contra 826,5 ao retirar 10 nós ao acaso |
+| Tema em comum ainda não vira coautoria | de 12.926 pares Saúde × Ciências Sociais com tema em comum, só 267 (2,1%) têm coautoria |
+| Internacionalização depende do denominador | Ciências Sociais: 249 trabalhos internacionais (6,3%); Medicina: 154 (18,0%) |
+| Modelo complexo não é garantia | a GCN teve F1 macro de 0,231, abaixo dos 0,507 da regra "maioria dos vizinhos" |
+
+![F1 macro da GCN comparada aos baselines](figuras/gcn.png)
+
 Projeto Integrado: Redes Sociais e Marketing — CDIA, 4º período · FACEI · PUC-SP · 2026.2 · Prof. Dr. Rooney R. A. Coelho.
 
 **Equipe:**
@@ -54,6 +66,8 @@ python executar_notebooks.py        # roda os 5 notebooks do zero, na ordem
 Ou abra cada notebook no Jupyter e use *Restart & Run All*, na ordem 01 a 05 (o 02 leva alguns minutos por causa da intermediação exata). No Colab, envie `analise.py` e a pasta `dados/` e rode as células na ordem. Sementes fixas: 42 (Louvain, amostras, predição) e 7, 42 e 2026 (GCN).
 
 ### App Streamlit (opcional)
+
+![App Streamlit: comunidades, áreas vizinhas e grafo do tema](figuras/app_streamlit.png)
 
 Depois de rodar o notebook 02 (que salva `resultados/app_temas.json`):
 
